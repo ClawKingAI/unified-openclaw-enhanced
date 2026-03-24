@@ -1,0 +1,72 @@
+# NemoClaw Policy: Minimal Allow
+#
+# Deny-by-default policy for Unified OpenClaw Enhanced
+# Only allows essential endpoints for operation
+
+version: "1.0"
+policy:
+  name: "unified-openclaw-minimal"
+  description: "Minimal allowlist for always-on agent operation"
+  
+  # Default: deny all
+  default_action: deny
+  
+  # Filesystem access tiers
+  filesystem:
+    read_only:
+      - ~/.openclaw/
+      - /data/.openclaw/workspace/
+    read_write:
+      - ~/.openclaw/workspace/
+      - /tmp/
+    denied:
+      - ~/.ssh/
+      - ~/.gnupg/
+      - /etc/shadow
+      - /root/
+  
+  # Network allowlist
+  network:
+    allowed_endpoints:
+      # OpenClaw ecosystem
+      - clawhub.com
+      - docs.openclaw.ai
+      - github.com/ClawKingAI
+      - github.com/openclaw
+      
+      # Package registries
+      - registry.npmjs.org
+      
+      # Model providers (adjust based on your config)
+      - api.nvidia.com
+      
+      # Messaging (adjust based on channels used)
+      - api.telegram.org
+      
+    denied_endpoints:
+      # Block social media (distractions)
+      - twitter.com
+      - facebook.com
+      - instagram.com
+      
+      # Block unknown destinations
+      - "*"  # Explicit deny for anything not in allowed
+  
+  # Inference routing (via OpenShell gateway)
+  inference:
+    provider: "nvidia"
+    model: "nvidia/z-ai/glm5"
+    route_through_gateway: true
+  
+  # Operator approvals required for:
+  approvals_required_for:
+    - new_endpoint_access
+    - filesystem_write_outside_workspace
+    - installing_new_packages
+    - modifying_config
+  
+  # Audit logging
+  audit:
+    log_file: ~/.openclaw/logs/nemoclaw-audit.log
+    log_network_requests: true
+    log_filesystem_access: true

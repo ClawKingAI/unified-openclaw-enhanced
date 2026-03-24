@@ -1,0 +1,45 @@
+{
+  // Personal development config
+  // Optimized for local use, fast iteration
+  
+  agents: {
+    defaults: {
+      model: "nvidia/z-ai/glm5",
+      heartbeat: {
+        every: "30m",
+        target: "last"
+      }
+    },
+    list: [
+      {
+        id: "main",
+        name: "Main Agent",
+        workspace: "~/.openclaw/workspace"
+      }
+    ]
+  },
+  
+  channels: {
+    telegram: {
+      enabled: true,
+      dmPolicy: "pairing",
+      groupPolicy: "allowlist"
+    }
+  },
+  
+  tools: {
+    sandbox: {
+      mode: "off"
+    }
+  },
+  
+  hooks: {
+    internal: {
+      enabled: true,
+      entries: {
+        "session-memory": { enabled: true },
+        "command-logger": { enabled: false }
+      }
+    }
+  }
+}

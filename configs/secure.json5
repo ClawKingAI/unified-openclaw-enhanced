@@ -1,0 +1,57 @@
+{
+  // Secure config for always-on operation
+  // Deny-by-default, sandboxed execution, strict allowlists
+  
+  agents: {
+    defaults: {
+      model: "nvidia/z-ai/glm5",
+      sandbox: {
+        mode: "non-main",
+        scope: "session",
+        workspaceAccess: "none"
+      },
+      heartbeat: {
+        every: "30m",
+        target: "none"
+      }
+    },
+    list: [
+      {
+        id: "main",
+        name: "Main Agent",
+        workspace: "~/.openclaw/workspace",
+        tools: {
+          allow: ["read", "write", "edit", "exec", "message", "web_search", "web_fetch"],
+          deny: ["gateway", "nodes", "cron"]
+        }
+      }
+    ]
+  },
+  
+  channels: {
+    telegram: {
+      enabled: true,
+      dmPolicy: "pairing",
+      allowFrom: ["6099470048"],
+      groupPolicy: "allowlist",
+      groupAllowFrom: ["6099470048"]
+    }
+  },
+  
+  tools: {
+    execApprovals: {
+      enabled: true,
+      approvers: ["6099470048"]
+    }
+  },
+  
+  hooks: {
+    internal: {
+      enabled: true,
+      entries: {
+        "session-memory": { enabled: true },
+        "command-logger": { enabled: true }
+      }
+    }
+  }
+}
