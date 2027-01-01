@@ -1,0 +1,17 @@
+{
+  "name": "unified-openclaw-enhanced",
+  "title": "Unified OpenClaw Enhanced",
+  "description": "A distribution layer for OpenClaw that composes the best practices from Agency Agents, Agentic Design Patterns, and NemoClaw into a coherent, installable package.",
+  "version": null,
+  "repository": "https://github.com/ClawKingAI/unified-openclaw-enhanced",
+  "owner": "ClawKingAI",
+  "license": "MIT",
+  "discover_skills": true,
+  "skills": [
+    "skills/memory/SKILL.md",
+    "skills/parallel/SKILL.md",
+    "skills/planning/SKILL.md",
+    "skills/reflection/SKILL.md",
+    "skills/routing/SKILL.md"
+  ]
+}

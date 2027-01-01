@@ -1,0 +1,7 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "unified-openclaw-enhanced",
+  "description": "A distribution layer for OpenClaw that composes the best practices from Agency Agents, Agentic Design Patterns, and NemoClaw into a coherent, installable package.",
+  "repository": "https://github.com/ClawKingAI/unified-openclaw-enhanced",
+  "license": "MIT"
+}
