@@ -1,3 +1,51 @@
+<p align="center">
+  <img src="docs/showcase/banner.png" width="100%" alt="unified-openclaw-enhanced · Choose a practical setup for your OpenClaw agents.">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Repository-Public-455564?style=flat-square" alt="Repository · Public">
+  <img src="https://img.shields.io/badge/Files-Bash-0969da?style=flat-square" alt="Files · Bash">
+</p>
+
+<p align="center">
+  <a href="https://github.com/ClawKingAI/unified-openclaw-enhanced">⭐ Star this repo</a>
+  &nbsp; · &nbsp; Repository showcase · <a href="https://davidmorgan.pro/">Built by David Morgan</a>
+  &nbsp; · &nbsp; <a href="https://davidmorgan.pro/blog">Blog</a>
+</p>
+
+<p align="center">
+  <img src="docs/showcase/preview.png" width="800" alt="OpenClaw distribution guide">
+  <br><sub>OpenClaw distribution guide</sub>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=bash,md,git" height="38" alt="Bash, Markdown, Git">
+</p>
+
+## Table of contents
+
+[How it works](#how-it-works) · [Commercial Services](#commercial-services) · [Getting Started](#getting-started) · [Harness compatibility](#harness-compatibility) · [Project guide](#project-guide) · [More from David Morgan](#more-from-david-morgan)
+
+## How it works
+
+The distribution combines agent definitions, skills and configuration profiles. Compare the personal and secure configurations to decide which fits the intended environment.
+
+## Commercial Services
+
+[Contact David Morgan](https://davidmorgan.pro/card) about OpenClaw configuration and agent workflows.
+
+## Getting Started
+
+Read [Design](DESIGN.md) and [Credits](CREDITS.md), then inspect the installation steps and scripts before changing your current setup.
+
+## Harness compatibility
+
+The installation guide targets OpenClaw. Read the configuration profiles before applying them.
+
+For Claude Code, Codex, Cursor, Gemini/Antigravity, Hermes or OpenClaw, start with the relevant instructions below or supply this README as context. Only use tools and files approved for that environment. A guide alone does not establish a tested integration.
+
+## Project guide
+
 # Unified OpenClaw Enhanced
 
 A distribution layer for OpenClaw that composes the best practices from Agency Agents, Agentic Design Patterns, and NemoClaw into a coherent, installable package.
@@ -113,3 +161,26 @@ When using NemoClaw:
 - **NemoClaw** — Security policies and sandbox orchestration
 
 See CREDITS.md for details.
+
+
+## More from David Morgan
+
+<p align="center">
+  <a href="https://davidmorgan.pro/">Website</a> &nbsp; · &nbsp;
+  <a href="https://davidmorgan.pro/blog">Blog</a> &nbsp; · &nbsp;
+  <a href="https://davidmorgan.pro/card">Digital card</a>
+</p>
+
+<p align="center">
+  <a href="https://x.com/davidmorgan_pro"><img src="https://cdn.simpleicons.org/x/828a95" width="25" height="25" alt="X"></a> &nbsp;
+  <a href="https://www.instagram.com/david_morgan_pro"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="25" height="25" alt="Instagram"></a> &nbsp;
+  <a href="https://www.linkedin.com/in/david-morgan-05a66b206/"><img src="https://skillicons.dev/icons?i=linkedin" width="25" height="25" alt="LinkedIn"></a> &nbsp;
+  <a href="https://www.tiktok.com/@david.morgan.pro"><img src="https://cdn.simpleicons.org/tiktok/828a95" width="25" height="25" alt="TikTok"></a> &nbsp;
+  <a href="https://www.youtube.com/@davidmorgan2821"><img src="https://cdn.simpleicons.org/youtube/FF0033" width="25" height="25" alt="YouTube"></a> &nbsp;
+  <a href="https://www.facebook.com/david.mo.554585"><img src="https://cdn.simpleicons.org/facebook/1877F2" width="25" height="25" alt="Facebook"></a> &nbsp;
+  <a href="https://github.com/ClawKingAI"><img src="https://cdn.simpleicons.org/github/828a95" width="25" height="25" alt="GitHub"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ClawKingAI/unified-openclaw-enhanced">⭐ Star this repo</a>
+</p>
